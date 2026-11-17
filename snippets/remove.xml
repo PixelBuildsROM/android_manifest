@@ -163,6 +163,7 @@
   <remove-project name="platform/packages/modules/Permission" />
   <remove-project name="platform/packages/modules/HealthFitness" />
   <remove-project name="platform/packages/modules/IntentResolver" />
+  <remove-project name="platform/packages/modules/NeuralNetworks" />
   <remove-project name="platform/packages/modules/RemoteKeyProvisioning" />
   <remove-project name="platform/packages/modules/StatsD" />
   <remove-project name="platform/packages/modules/Wifi" />
@@ -171,12 +172,15 @@
   <remove-project name="platform/packages/providers/DownloadProvider" />
   <remove-project name="platform/packages/providers/MediaProvider" />
   <remove-project name="platform/packages/providers/TelephonyProvider" />
+  <remove-project name="platform/packages/services/BuiltInPrintService" />
   <remove-project name="platform/packages/services/Car" />
   <remove-project name="platform/packages/services/Telecomm" />
   <remove-project name="platform/packages/services/Telephony" />
   <remove-project name="platform/packages/services/Mms" />
+  <remove-project name="platform/packages/services/Iwlan" />
 
   <!-- System repos -->
+   <remove-project name="platform/system/ca-certificates" />
   <remove-project name="platform/system/core" />
   <remove-project name="platform/system/sepolicy" />
   <remove-project name="platform/system/bpf" />
@@ -190,6 +194,8 @@
   <remove-project name="platform/system/incremental_delivery" />
 
   <!-- External -->
+  <remove-project name="platform/external/aac" />
+  <remove-project name="platform/external/avb" />
   <remove-project name="platform/external/dng_sdk" />
   <remove-project name="platform/external/giflib" />
   <remove-project name="platform/external/libnl" />
@@ -207,6 +213,7 @@
   <remove-project name="platform/external/boringssl" />
   <remove-project name="platform/external/bouncycastle" />
   <remove-project name="platform/external/setupcompat" />
+  <remove-project name="platform/external/tremolo" />
   <remove-project name="platform/external/chromium-webview" />
   <remove-project name="platform/external/sqlite" />
   <remove-project name="platform/external/libpng" />
