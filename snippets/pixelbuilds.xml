@@ -196,8 +196,10 @@
   <project path="packages/overlays/customization" name="android_packages_overlays_customization" remote="pixelbuilds" />
 
   <!-- System Repos -->
+  <project path="system/apex" name="android_system_apex" remote="pixelbuilds" />
   <project path="system/ca-certificates" name="android_system_ca-certificates" remote="pixelbuilds" />
   <project path="system/core" name="android_system_core" remote="pixelbuilds" />
+  <project path="system/gsid" name="android_system_gsid" remote="pixelbuilds" />
   <project path="system/sepolicy" name="android_system_sepolicy" remote="pixelbuilds" revision="unity" />
   <project path="system/bpf" name="android_system_bpf" remote="pixelbuilds" revision="unity" />
   <project path="system/keymint" name="android_system_keymint" remote="pixelbuilds" revision="unity" />
